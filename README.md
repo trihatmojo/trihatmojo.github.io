@@ -1,2 +1,41 @@
-# trihatmojo.github.io
-Personal Developer Portfolio — Bagas Trihat (@trihatmojo) | AI Agents, Node.js &amp; Web Apps
+# Bagas Trihat (`@trihatmojo`)
+
+**Builder & Developer | AI Agentic Workflows, Node.js Automation & Practical Web Apps**
+
+> Open to Software, Backend, and AI Engineering roles & collaborations.
+
+---
+
+## Featured Production Projects
+
+### 1. Neon Multi-Agent & Viral WhatsApp Bot (v5.3.1)
+24/7 autonomous WhatsApp multi-agent swarm running on **Render Free Tier** with zero paid infrastructure.
+- **Architecture:** Modular Node.js (ESM) separating core orchestration (`index.js`) from zero-quota media & utility commands (`viral.js`).
+- **AI Engine:** 5-Agent Gemini Swarm (`gemini-4-neon` → `gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.6-flash`) with multi-key auto-rotation and 15 function-calling tools.
+- **Media Engine:** Dynamic pixel-width SVG layout auto-fit (anti-clipping) and zero-FFmpeg Sharp native animated WebP stickers (`/bratvid`, `/bratvidgreen`, `/attp`).
+- **Resilience:** Kuota-Saver middleware blocking WhatsApp Channels (`@newsletter`), broadcasts, and group spam + File Studio (`/buatfile`, `/editfile`, `/files`).
+
+### 2. ATS CV & Keyword Gap Analyzer
+100% client-side resume readiness and ATS auditing web application hosted on GitHub Pages.
+- **Capabilities:** 4-dimension ATS scoring, side-by-side job description keyword gap detection, quantified impact auditing, and one-click Markdown report export.
+
+### 3. Crypto & Market Analytics Dashboard
+Real-time market tracker built with pure JavaScript and lightweight SVG visualizations.
+- **Capabilities:** Live CoinGecko pricing, 7-day SVG sparklines, instant USD/IDR currency toggle, persistent watchlist, and graceful rate-limit fallback.
+
+---
+
+## Core Tech Stack
+
+| Domain | Technologies |
+| --- | --- |
+| **AI & Agents** | Google Gemini API (`@google/genai`), ReAct Function Calling, Multi-Key Rotation, Multimodal I/O |
+| **Backend & Automation** | Node.js (ES Modules), Express.js, Baileys WebSocket Auth, REST APIs, Error Recovery |
+| **Frontend & Media** | JavaScript, HTML5/CSS3, Sharp (Native Animated WebP & SVG), Dynamic SVG Typography |
+| **Cloud & DevOps** | Git & GitHub, Render Cloud, GitHub Pages, Live Telemetry & Uptime Monitoring |
+
+---
+
+## Connect
+- **GitHub:** `@trihatmojo`
+- **LinkedIn:** **Bagas Trihat**
