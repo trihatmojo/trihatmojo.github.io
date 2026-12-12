@@ -23,6 +23,10 @@
 Real-time market tracker built with pure JavaScript and lightweight SVG visualizations.
 - **Capabilities:** Live CoinGecko pricing, 7-day SVG sparklines, instant USD/IDR currency toggle, persistent watchlist, and graceful rate-limit fallback.
 
+### 4. StudyBuddy SMP (Algonova Holiday Challenge 2026)
+Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.github.io/studybuddy-smp`).
+- **Capabilities:** Pomodoro focus timer with XP system, Grade 9 quick quiz with instant explanations, searchable & pinnable formula notes, and progress charts with daily missions saved in `localStorage`.
+
 ---
 
 ## Core Tech Stack
