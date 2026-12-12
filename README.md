@@ -28,12 +28,15 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 - **Capabilities:** Pomodoro focus timer with XP system, Grade 9 quick quiz with instant explanations, searchable & pinnable formula notes, and progress charts with daily missions saved in `localStorage`.
 
 ---
-## Merged Open-Source Contributions (10 PRs)
-- **anoopcodehack/DevBoard (PR #712–#715, #727 — Merged)** — 5 UI/UX & analytics features for developer task board.
+## Merged Open-Source Contributions (11 PRs)
+- **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — 6 UI/UX & analytics features for developer task board (including GitHub Issue # URL auto-fill).
 - **8f4e/8f4e (PR #1725, #1729 — Merged)** — TypeScript WebAssembly compiler preparser & shared tokenizer/editor-state refactor.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Minute-precision UTC ISO 8601 timestamp fix across Node.js & Go SDKs.
 - **sTUNTOW/openhalal (PR #13 — Merged)** — 14 verified Open Food Facts halal certifier taxonomy tags.
 - **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Jest mock cleanup fix to prevent cross-test state leaks.
+---
+## Certifications
+- **[Legacy JavaScript Algorithms and Data Structures V7 — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/javascript-algorithms-and-data-structures)** — Developer Certification (~300 hours of work, issued December 12, 2026).
 ---
 
 ## Core Tech Stack
