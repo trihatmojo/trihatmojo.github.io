@@ -28,6 +28,13 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 - **Capabilities:** Pomodoro focus timer with XP system, Grade 9 quick quiz with instant explanations, searchable & pinnable formula notes, and progress charts with daily missions saved in `localStorage`.
 
 ---
+## Merged Open-Source Contributions (9 PRs)
+- **anoopcodehack/DevBoard (PR #712, #713, #714, #715 — Merged)** — 4 UI/UX & analytics features for developer task board.
+- **8f4e/8f4e (PR #1725, #1729 — Merged)** — TypeScript WebAssembly compiler preparser & shared tokenizer/editor-state refactor.
+- **aiacta-org/aiacta (PR #221 — Merged)** — Minute-precision UTC ISO 8601 timestamp fix across Node.js & Go SDKs.
+- **sTUNTOW/openhalal (PR #13 — Merged)** — 14 verified Open Food Facts halal certifier taxonomy tags.
+- **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Jest mock cleanup fix to prevent cross-test state leaks.
+---
 
 ## Core Tech Stack
 
