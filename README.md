@@ -36,6 +36,7 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 - **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Jest mock cleanup fix to prevent cross-test state leaks.
 ---
 ## Certifications
+- **[Legacy Responsive Web Design V8 — freeCodeCamp](https://freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/responsive-web-design)** — Developer Certification (~300 hours of work, issued December 13, 2026).
 - **[Legacy JavaScript Algorithms and Data Structures V7 — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/javascript-algorithms-and-data-structures)** — Developer Certification (~300 hours of work, issued December 12, 2026).
 ---
 
