@@ -28,7 +28,8 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 - **Capabilities:** Pomodoro focus timer with XP system, Grade 9 quick quiz with instant explanations, searchable & pinnable formula notes, and progress charts with daily missions saved in `localStorage`.
 
 ---
-## Merged Open-Source Contributions (11 PRs)
+## Merged Open-Source Contributions (12 PRs)
+- **radekwojpl2/session-observer (PR #233 — Merged)** — Configurable Settings view visibility toggles (`feat(views): show or hide views from Settings`) for an AI coding-agent dashboard.
 - **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — 6 UI/UX & analytics features for developer task board (including GitHub Issue # URL auto-fill).
 - **8f4e/8f4e (PR #1725, #1729 — Merged)** — TypeScript WebAssembly compiler preparser & shared tokenizer/editor-state refactor.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Minute-precision UTC ISO 8601 timestamp fix across Node.js & Go SDKs.
