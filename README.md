@@ -11,9 +11,9 @@
 ### 1. Neon Multi-Agent & Viral WhatsApp Bot (v5.3.1)
 24/7 autonomous WhatsApp multi-agent swarm running on **Render Free Tier** with zero paid infrastructure.
 - **Architecture:** Modular Node.js (ESM) separating core orchestration (`index.js`) from zero-quota media & utility commands (`viral.js`).
-- **AI Engine:** 5-Agent Gemini Swarm (`gemini-4-neon` → `gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.6-flash`) with multi-key auto-rotation and 15 function-calling tools.
+- **AI Engine:** 5-Agent Gemini Swarm (`gemini-4-neon` → `gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.6-flash`) with multi-key auto-rotation and 17 function-calling tools (including archived chat history & media inspection).
 - **Media Engine:** Dynamic pixel-width SVG layout auto-fit (anti-clipping) and zero-FFmpeg Sharp native animated WebP stickers (`/bratvid`, `/bratvidgreen`, `/attp`).
-- **Resilience:** Kuota-Saver middleware blocking WhatsApp Channels (`@newsletter`), broadcasts, and group spam + File Studio (`/buatfile`, `/editfile`, `/files`).
+- **Resilience:** Kuota-Saver middleware blocking WhatsApp Channels (`@newsletter`), broadcasts, and group spam + persistent Cloudflare KV storage with /off & /on state persistence + File Studio (`/buatfile`, `/editfile`, `/files`).
 
 ### 2. ATS CV & Keyword Gap Analyzer
 100% client-side resume readiness and ATS auditing web application hosted on GitHub Pages.
