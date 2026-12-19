@@ -28,10 +28,12 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 - **Capabilities:** Pomodoro focus timer with XP system, Grade 9 quick quiz with instant explanations, searchable & pinnable formula notes, and progress charts with daily missions saved in `localStorage`.
 
 ---
-## Merged Open-Source Contributions (12 PRs)
+## Merged Open-Source Contributions (23 PRs)
+- **anoopcodehack/DevBoard (PR #712–#715, #727, #731, #791 — 7 Merged)** — 7 UI/UX & analytics features for developer task board (including GitHub Issue # URL auto-fill and persisted heatmap collapsed state).
+- **rikkurea-boop/DataForge (PR #23–#26 — 4 Merged)** — Multilingual SFT dataset examples & contributions.
+- **8f4e/8f4e (PR #1725, #1729 — 2 Merged)** — TypeScript WebAssembly compiler preparser & shared tokenizer/editor-state refactor.
 - **radekwojpl2/session-observer (PR #233 — Merged)** — Configurable Settings view visibility toggles (`feat(views): show or hide views from Settings`) for an AI coding-agent dashboard.
-- **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — 6 UI/UX & analytics features for developer task board (including GitHub Issue # URL auto-fill).
-- **8f4e/8f4e (PR #1725, #1729 — Merged)** — TypeScript WebAssembly compiler preparser & shared tokenizer/editor-state refactor.
+- **lingdojo/kana-dojo (PR #35417 — Merged)**, **ProstoAndriuha/codesnap (PR #173 — Merged)**, **mertkayacs/postkitty (#28)**, **jevoss (#19)**, **tholos (#41)**, **nudarofficial/humanize (#8)** — 6 merged open-source contributions across web & developer tools.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Minute-precision UTC ISO 8601 timestamp fix across Node.js & Go SDKs.
 - **sTUNTOW/openhalal (PR #13 — Merged)** — 14 verified Open Food Facts halal certifier taxonomy tags.
 - **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Jest mock cleanup fix to prevent cross-test state leaks.
@@ -39,6 +41,7 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 ## Certifications
 - **[Legacy Responsive Web Design V8 — freeCodeCamp](https://freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/responsive-web-design)** — Developer Certification (~300 hours of work, issued December 13, 2026).
 - **[Legacy JavaScript Algorithms and Data Structures V7 — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/javascript-algorithms-and-data-structures)** — Developer Certification (~300 hours of work, issued December 12, 2026).
+- **Apa itu AI Generatif? — LinkedIn Learning** — Course Certificate by Pinar Demirdag (issued December 17, 2026).
 ---
 
 ## Core Tech Stack
@@ -54,4 +57,4 @@ Single-file, zero-CDN web study companion live on GitHub Pages (`trihatmojo.gith
 
 ## Connect
 - **GitHub:** `@trihatmojo`
-- **LinkedIn:** **Bagas Trihat**
+- **LinkedIn:** [Bagas Trihat](https://www.linkedin.com/in/trihatmojo/)
